@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm HMAIED Oussema</h1>
-<h3 align="center">A passionate Software Engineer with 2 years of experience</h3>
+<h3 align="center">A passionate Software Engineer with 3 years of experience</h3>
 
-- 🔭 I’m a Software Engineer with **2 years of experience** working with various technologies and frameworks, contributing to the development of complex software solutions.
+- 🔭 I’m a Software Engineer with **3 years of experience** working with various technologies and frameworks, contributing to the development of complex software solutions.
 
 - 👨‍💻 Some of my projects are available at My Profile
   
